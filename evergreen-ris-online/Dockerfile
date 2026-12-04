@@ -1,8 +1,12 @@
-FROM python:3.12-slim
-ENV PYTHONUNBUFFERED=1 EVERGREEN_HOME=/tmp/evergreen-data PORT=7860
-WORKDIR /app
-COPY . /app
-RUN useradd -m app && chown -R app /app
-USER app
-EXPOSE 7860
-CMD ["python", "cloud.py"]
+services:
+  - type: web
+    name: evergreen-ris-demo
+    runtime: docker
+    rootDir: evergreen-ris-online
+    plan: free
+    healthCheckPath: /api/ping
+    envVars:
+      - key: DEMO_ADMIN_PASSWORD
+        value: demo1234
+      - key: DEMO_RESET_HOURS
+        value: "12"
