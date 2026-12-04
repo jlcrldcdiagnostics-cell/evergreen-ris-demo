@@ -1,4 +1,3 @@
-# Works on Render, Hugging Face Spaces (Docker), Railway, Fly.io, Google Cloud Run ... any Docker host.
 FROM python:3.12-slim
 ENV PYTHONUNBUFFERED=1 EVERGREEN_HOME=/tmp/evergreen-data PORT=7860
 WORKDIR /app
