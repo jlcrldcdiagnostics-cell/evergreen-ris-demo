@@ -1,0 +1,12 @@
+# Render "Blueprint": New + > Blueprint > pick your GitHub repo. Free plan, no credit card.
+services:
+  - type: web
+    name: evergreen-ris-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/ping
+    envVars:
+      - key: DEMO_ADMIN_PASSWORD
+        value: demo1234
+      - key: DEMO_RESET_HOURS
+        value: "12"

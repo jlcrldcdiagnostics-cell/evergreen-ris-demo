@@ -1,0 +1,33 @@
+PUT EVERGREEN RIS ONLINE - FREE  (about 10 minutes, no credit card)
+===================================================================
+You get a link like  https://evergreen-ris-demo.onrender.com  that anybody can open in Chrome / Edge / phone.
+The demo has FAKE data only and resets itself every 12 hours.
+
+OPTION A - RENDER.COM  (easiest)
+  1. Make a free account at github.com > New repository (name: evergreen-ris-demo, Public) > "uploading an existing file"
+     and drag in EVERYTHING inside this folder (cloud.py, Dockerfile, render.yaml, evergreen/ ...). Commit.
+  2. Make a free account at render.com (sign in with GitHub).
+  3. New + > Blueprint > choose your evergreen-ris-demo repo > Apply.
+     (or New + > Web Service > your repo > Language: Docker > Instance type: Free)
+  4. Wait 3-5 minutes. Render shows your link at the top. Open it, tap "admin" on the sign-in screen, Sign in.
+  Note: the free plan sleeps after ~15 minutes without visitors; the first visit afterwards takes ~50 seconds to wake it.
+
+OPTION B - HUGGING FACE SPACES
+  1. Make a free account at huggingface.co > New Space > SDK: Docker > Blank > Public.
+  2. Files > Add file > Upload files: drag in everything in this folder (README.md already has the needed header).
+  3. It builds by itself. Your link:  https://<your-name>-<space-name>.hf.space
+
+SHARE IT
+  Send the link. The sign-in screen shows the demo accounts and a "sample data only" notice.
+    admin / demo1234 (everything)    xray / demo1234 (X-ray worklist only)    cashier / demo1234 (charging)
+  For Google to find it, put the link on a public page (GitHub README, Facebook page, website); Google indexes public links by itself.
+
+CHANGE THE DEMO PASSWORD / RESET TIME
+  Render: your service > Environment: DEMO_ADMIN_PASSWORD, DEMO_RESET_HOURS (0 = never reset).
+
+IMPORTANT
+  * This online build is ONLY for showing the screens. Do NOT type real patients: free hosts are public and data is not kept safe.
+  * Real clinic use stays on the Windows install (INSTALL.bat): it must talk to the X-ray / ultrasound machines,
+    which a website on the internet cannot do.
+  * Switched off online on purpose: machine ports (DICOM/HL7/ASTM), MWL link, SMS modem, folder watching, branch sync.
+  * Test on your own PC first:   python cloud.py   then open http://localhost:7860

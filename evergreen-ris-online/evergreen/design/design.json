@@ -1,0 +1,6 @@
+{
+  "_help": "Starting look of the program. The Appearance page of the program saves the changes you make; this file is only used the first time (or after you delete the saved look). The page layout and colours of the design itself live in ui/css/design.css.",
+  "brand": {"name": "Evergreen Hospital", "logo": null, "color": "#4FB3A9", "theme": "auto", "nav": {}},
+  "departments": {"LAB": "Laboratory", "XRAY": "X-ray", "US": "Ultrasound", "ECG": "ECG / 2D Echo", "OTHER": "Other"},
+  "ris_menu": ["Charging", "Laboratory", "X-ray", "Ultrasound", "ECG", "Results", "HL7 Monitor", "SMS"]
+}

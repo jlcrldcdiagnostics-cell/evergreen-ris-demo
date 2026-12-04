@@ -1,0 +1,156 @@
+{
+  "_help": "Each list is 'where to look', first non-empty wins. Format SEG-FIELD or SEG-FIELD.COMPONENT. 'match' = words that identify the sender in MSH-3 / MSH-4. Add a new block to teach the app another system.",
+  "WEBCIMS": {
+    "match": [
+      "WEBCIMS",
+      "CIMS"
+    ],
+    "fields": {
+      "patient_id": [
+        "PID-3.1",
+        "PID-2.1",
+        "PID-4.1"
+      ],
+      "name": [
+        "PID-5"
+      ],
+      "name_order": "AUTO",
+      "birth": [
+        "PID-7"
+      ],
+      "sex": [
+        "PID-8"
+      ],
+      "mobile": [
+        "PID-13",
+        "PID-14"
+      ],
+      "test": [
+        "OBR-4"
+      ],
+      "obr": [
+        "OBR-2.1",
+        "OBR-3.1"
+      ],
+      "doctor": [
+        "OBR-16.3",
+        "PV1-7.3"
+      ],
+      "doctor_first": [],
+      "dept": [
+        "OBR-24",
+        "FT1-13"
+      ],
+      "price": [
+        "FT1-11.1"
+      ],
+      "doctor_full": [
+        "OBR-16.2",
+        "OBR-15.2",
+        "PV1-7.2"
+      ],
+      "when": [
+        "OBR-6",
+        "OBR-7"
+      ]
+    }
+  },
+  "HCLAB": {
+    "match": [
+      "HCLAB",
+      "HCL"
+    ],
+    "fields": {
+      "patient_id": [
+        "PID-3.1",
+        "PID-2.1",
+        "PID-4.1"
+      ],
+      "name": [
+        "PID-5"
+      ],
+      "name_order": "AUTO",
+      "birth": [
+        "PID-7"
+      ],
+      "sex": [
+        "PID-8"
+      ],
+      "mobile": [
+        "PID-13",
+        "PID-14"
+      ],
+      "test": [
+        "OBR-4"
+      ],
+      "obr": [
+        "OBR-2.1",
+        "OBR-3.1"
+      ],
+      "doctor": [
+        "OBR-16.3"
+      ],
+      "doctor_first": [
+        "OBR-16.2"
+      ],
+      "dept": [
+        "OBR-24"
+      ],
+      "price": [
+        "FT1-11.1"
+      ]
+    }
+  },
+  "GENERIC": {
+    "match": [],
+    "fields": {
+      "patient_id": [
+        "PID-3.1",
+        "PID-2.1",
+        "PID-4.1",
+        "PID-18.1"
+      ],
+      "name": [
+        "PID-5"
+      ],
+      "name_order": "AUTO",
+      "birth": [
+        "PID-7"
+      ],
+      "sex": [
+        "PID-8"
+      ],
+      "mobile": [
+        "PID-13",
+        "PID-14"
+      ],
+      "test": [
+        "OBR-4",
+        "FT1-7",
+        "OBX-3"
+      ],
+      "obr": [
+        "OBR-2.1",
+        "OBR-3.1",
+        "ORC-2.1"
+      ],
+      "doctor": [
+        "OBR-16.3",
+        "PV1-7.3",
+        "ORC-12.3"
+      ],
+      "doctor_first": [
+        "OBR-16.2",
+        "PV1-7.2",
+        "ORC-12.2"
+      ],
+      "dept": [
+        "OBR-24",
+        "FT1-13"
+      ],
+      "price": [
+        "FT1-11.1"
+      ]
+    }
+  }
+}
